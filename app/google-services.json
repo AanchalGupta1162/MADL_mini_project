@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "356762058454",
+    "project_id": "closetiq-fb321",
+    "storage_bucket": "closetiq-fb321.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356762058454:android:709dc7239ac7593b87d377",
+        "android_client_info": {
+          "package_name": "com.example.closet_iq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "356762058454-dfld66uuntj2h20qmn5hfa9fpiqon8qk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.closet_iq",
+            "certificate_hash": "7add302725b063beddb5b53472da8ae5c83ddbd9"
+          }
+        },
+        {
+          "client_id": "356762058454-tic1evo67r8eku901lpog6m4hd6cpjjp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuWZz_lmTZXgHXMt9JxFGSqp1oC2qnyMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "356762058454-tic1evo67r8eku901lpog6m4hd6cpjjp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
